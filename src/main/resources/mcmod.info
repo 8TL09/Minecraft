@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "creativehelper",
+    "name": "Creative Helper",
+    "description": "Personal client-side accessibility and Creative/Singleplayer utility mod for Minecraft 1.8.9 (Forge / Lunar Client).",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["Personal"],
+    "credits": "Personal utility mod"
+  }
+]
